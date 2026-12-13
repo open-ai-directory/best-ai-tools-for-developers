@@ -196,6 +196,10 @@
 <td><strong><a href="https://www.qodo.ai/pricing/">Qodo</a></strong><br><sub>AI platform combining automatic unit test generation, PR code review, and CI test-coverage tracking across a codebase. <code>Freemium</code></sub></td>
 </tr>
 <tr>
+<td width="48"><img src="assets/icons/testence.png" width="32" height="32" alt="Testence icon"></td>
+<td><strong><a href="https://github.com/kiselas/testence">Testence</a></strong><br><sub>Python framework for developers who use coding agents to write Playwright tests and replay them in pytest without a model. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="48"><img src="assets/icons/testim.png" width="32" height="32" alt="Testim icon"></td>
 <td><strong><a href="https://www.testim.io/">Testim</a></strong><br><sub>Tricentis-owned AI test automation platform that generates and self-heals UI test scripts as the underlying application changes. <code>Paid (enterprise/custom pricing)</code></sub></td>
 </tr>
